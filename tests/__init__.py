@@ -1,1 +1,0 @@
-"""CyberPowerHouse test suite."""
