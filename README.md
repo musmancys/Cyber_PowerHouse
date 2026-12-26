@@ -10,6 +10,7 @@
 
 > **Passive and defensive only.** Cyber PowerHouse reads source code, archives, public GitHub repos and public HTTP responses. It never exploits, brute-forces, or tests credentials. Every scan requires explicit consent that you own the target or have permission to test it.
 
+**The app is deployed on vercel: https://cyber-power-house.vercel.app/ **
 ---
 
 ## Table of contents
